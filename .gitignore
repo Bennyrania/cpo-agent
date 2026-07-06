@@ -1,0 +1,25 @@
+# CPO Agent - Git 忽略规则
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# 运行时输出
+prd_output/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系统
+.DS_Store
+Thumbs.db
